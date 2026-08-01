@@ -7,8 +7,10 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 
+import dev.sansel.mod.item.SanselStick;
+
 public class ModItems {
-    public static final Item SANSEL_STICK = registerItem("sansel_stick", new Item(new Item.Properties()));
+    public static final Item SANSEL_STICK = registerItem("sansel_stick", new SanselStick(new Item.Properties()));
 
     private static Item registerItem(String name, Item item) {
         return Registry.register(BuiltInRegistries.ITEM, SanseLsTutorialMod.id(name), item);
