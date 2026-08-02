@@ -1,12 +1,13 @@
 package dev.sansel.mod;
 
-
-import dev.sansel.mod.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 import net.minecraft.resources.ResourceLocation;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+
+import dev.sansel.mod.block.ModBlocks;
+import dev.sansel.mod.item.ModItems;
 
 public class SanseLsTutorialMod implements ModInitializer {
 	public static final String MOD_ID = "sansels-tutorial-mod";
@@ -19,6 +20,7 @@ public class SanseLsTutorialMod implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		ModItems.registerModItems();
+		ModBlocks.registerModBlocks();
 	}
 
 	public static ResourceLocation id(String path) {

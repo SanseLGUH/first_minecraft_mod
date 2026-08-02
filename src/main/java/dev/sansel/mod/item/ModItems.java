@@ -1,12 +1,12 @@
 package dev.sansel.mod.item;
 
-import dev.sansel.mod.SanseLsTutorialMod;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 
+import dev.sansel.mod.SanseLsTutorialMod;
 import dev.sansel.mod.item.SanselStick;
 
 public class ModItems {
