@@ -7,7 +7,6 @@ import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 
 import dev.sansel.mod.SanseLsTutorialMod;
-import dev.sansel.mod.item.SanselStick;
 
 public class ModItems {
     public static final Item SANSEL_STICK = registerItem("sansel_stick", new SanselStick(new Item.Properties()));

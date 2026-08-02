@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "sansels-tutorial-mod:block/sansel_block"
+    }
+  }
+}

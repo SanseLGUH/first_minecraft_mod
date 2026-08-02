@@ -1,7 +1,6 @@
 package dev.sansel.mod.block;
 
 import dev.sansel.mod.SanseLsTutorialMod;
-import dev.sansel.mod.item.ModItems;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
