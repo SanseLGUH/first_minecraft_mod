@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "dev.sansel.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"SanselStickMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
